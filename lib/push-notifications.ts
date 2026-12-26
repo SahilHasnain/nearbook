@@ -19,7 +19,7 @@ export async function registerForPushNotifications(): Promise<string | null> {
       name: "NearBook activity",
       importance: Notifications.AndroidImportance.MAX,
       vibrationPattern: [0, 250, 250, 250],
-      lightColor: "#D4A24C",
+      lightColor: "#d4a24c",
     });
   }
 
